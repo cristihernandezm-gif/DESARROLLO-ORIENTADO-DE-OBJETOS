@@ -9,7 +9,7 @@ public class ConnectionDataBase {
     private final static String USUARIO = "root";
     private final static String PASSWORD = "root";
 
-    public static Connection getConnection() throws SQLException, ClassNotFoundException {
+    public static Connection getConnection() throws SQLException {
         return DriverManager.getConnection(URL, USUARIO, PASSWORD);
     }
 
