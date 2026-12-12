@@ -70,7 +70,7 @@ public class MainController {
         colPrioridad.setCellValueFactory(c -> new SimpleStringProperty(c.getValue().getPrioridad().toString()));
         colEstado.setCellValueFactory(c -> new SimpleStringProperty(c.getValue().getEstado().toString()));
         // Polimorfismo visible en la tabla (IE 1.5.1, C2)
-        colCostoTotal.setCellValueFactory(c -> new SimpleDoubleProperty(c.getValue().calcularCostoEnvio()).asObject());
+        colCostoTotal.setCellValueFactory(c -> new SimpleDoubleProperty(c.getValue().calcularCostoEnvio(0)).asObject());
     }
 
     private void configurarFiltroDinamico() {
@@ -125,7 +125,7 @@ public class MainController {
             return;
         }
         // Polimorfismo de interfaz Despachable (C3)
-        mostrarAlerta(Alert.AlertType.INFORMATION, "Guía de Despacho", seleccionado.generarDetalleGuia());
+        mostrarAlerta(Alert.AlertType.INFORMATION, "Guía de Despacho", seleccionado.getDetalleEspecifico());
     }
 
     @FXML
