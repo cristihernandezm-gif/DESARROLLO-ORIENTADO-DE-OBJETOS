@@ -81,7 +81,7 @@
                         <id>default-cli</id>
                         <configuration>
                             <mainClass>
-                                com.example.distribuidorapansur/com.example.distribuidorapansur.HelloApplication
+                                com.example.distribuidorapansur/com.example.distribuidorapansur.mainApp
                             </mainClass>
                             <launcher>app</launcher>
                             <jlinkZipName>app</jlinkZipName>
