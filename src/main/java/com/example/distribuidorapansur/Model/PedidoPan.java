@@ -5,7 +5,7 @@ import com.example.distribuidorapansur.Model.Enum.FormatoPan;
 import com.example.distribuidorapansur.Model.Enum.PrioridadDespacho;
 import com.example.distribuidorapansur.Model.Enum.VariedadPan;
 
-public abstract class PedidoPan extends Pedido {
+public class PedidoPan extends Pedido {
     private static final double PRECIO_BASE_KILO = 2000.0;
     private static final double DESCUENTO_PRECOCIDO_KILO = 300.0;
 

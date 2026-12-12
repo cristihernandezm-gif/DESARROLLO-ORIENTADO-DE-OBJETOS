@@ -7,7 +7,7 @@ import java.sql.SQLException;
 public class ConnectionBD {
     private final static String URL = "jdbc:mysql://localhost:3306/DistribuidoraPanSur";
     private final static String USUARIO = "root";
-    private final static String PASSWORD = "root";
+    private final static String PASSWORD = "root123";
 
     public static Connection obtenerConexion() throws SQLException {
         return DriverManager.getConnection(URL, USUARIO, PASSWORD);

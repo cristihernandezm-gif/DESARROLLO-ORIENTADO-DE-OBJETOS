@@ -4,7 +4,7 @@ import com.example.distribuidorapansur.Model.Enum.CategoriaReposteria;
 import com.example.distribuidorapansur.Model.Enum.EstadoPedido;
 import com.example.distribuidorapansur.Model.Enum.PrioridadDespacho;
 
-public abstract class PedidoReposteria extends Pedido {
+public class PedidoReposteria extends Pedido {
     private static final double PRECIO_POR_BANDEJA = 15000.0;
     private static final double RECARGO_CADENA_FRIO = 5000.0;
 

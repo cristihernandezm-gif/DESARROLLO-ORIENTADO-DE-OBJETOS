@@ -4,7 +4,7 @@ import com.example.distribuidorapansur.Model.Enum.EstadoPedido;
 import com.example.distribuidorapansur.Model.Enum.PrioridadDespacho;
 import com.example.distribuidorapansur.Model.Enum.TipoHarina;
 
-public abstract class PedidoHarina extends Pedido {
+public class PedidoHarina extends Pedido {
     private static final double PRECIO_POR_KILO = 1200.0;
     private static final double RECARGO_HARINA_FUERZA = 3000.0;
 

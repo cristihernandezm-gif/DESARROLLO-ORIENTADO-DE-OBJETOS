@@ -149,7 +149,7 @@ public class MainController {
     @FXML
     private void onNuevoCliente() {
         try {
-            FXMLLoader loader = new FXMLLoader(getClass().getResource("/cl/pansur/view/ClienteFormView.fxml"));
+            FXMLLoader loader = new FXMLLoader(getClass().getResource("/com/example/distribuidorapansur/ClienteForm-View.fxml"));
             Parent root = loader.load();
             ClienteFormController controller = loader.getController();
             controller.setClienteRepository(clienteRepository);
@@ -166,7 +166,7 @@ public class MainController {
 
     private void abrirFormularioPedido(Pedido pedidoAEditar) {
         try {
-            FXMLLoader loader = new FXMLLoader(getClass().getResource("/cl/pansur/view/PedidoFormView.fxml"));
+            FXMLLoader loader = new FXMLLoader(getClass().getResource("/com/example/distribuidorapansur/PedidoForm-View.fxml"));
             Parent root = loader.load();
             PedidoFormController controller = loader.getController();
             controller.inicializarDatos(pedidoRepository, clienteRepository, pedidoAEditar);
