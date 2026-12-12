@@ -5,7 +5,7 @@ import java.sql.DriverManager;
 import java.sql.SQLException;
 
 public class ConnectionBD {
-    private final static String URL = "jdbc:mysql://localhost:3306/DistribuidoraPanSur";
+    private final static String URL = "jdbc:mysql://localhost:3306/distribuidorapansurBD";
     private final static String USUARIO = "root";
     private final static String PASSWORD = "root123";
 
