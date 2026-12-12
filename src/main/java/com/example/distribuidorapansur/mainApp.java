@@ -22,7 +22,7 @@ public class mainApp extends Application {
         ClienteRepository clienteRepo = new ClienteRepository(clienteDAO);
         PedidoRepository pedidoRepo = new PedidoRepository(pedidoDAO);
 
-        FXMLLoader loader = new FXMLLoader(getClass().getResource("/com/example/distribuidorapansur/main-View.fxml"));
+        FXMLLoader loader = new FXMLLoader(getClass().getResource("/com/example/distribuidorapansur/main-view.fxml"));
         Scene scene = new Scene(loader.load(), 1050, 600);
 
         MainController mainController = loader.getController();

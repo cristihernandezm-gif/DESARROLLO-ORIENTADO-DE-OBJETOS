@@ -1,4 +1,4 @@
-module DistribuidoraPanSur {
+module distribuidorapansur{
     requires javafx.controls;
     requires javafx.fxml;
     requires java.sql;
