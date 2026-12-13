@@ -28,8 +28,6 @@ CREATE TABLE IF NOT EXISTS pedidos (
         ON DELETE RESTRICT
 );
 
-SELECT * FROM pedidos;
-SELECT * FROM clientes;
 
 INSERT INTO clientes (rut, nombre_comercial, tipo_local, telefono) VALUES
 ('76123456-7', 'Almacén Don Pedro', 'ALMACEN', '987654321'),
@@ -42,3 +40,6 @@ INSERT INTO pedidos (
 ('PED-0105', 5, 'URGENTE', 'REGISTRADO', 'HARINA', 'FUERZA', 25, NULL, NULL, NULL, NULL, 1),
 ('PED-4820', 20, 'NORMAL', 'EN_PREPARACION', 'PAN', NULL, NULL, 'MARRAQUETA', 'FRESCO', NULL, NULL, 1),
 ('PED-5100', 4, 'URGENTE', 'EN_REPARTO', 'REPOSTERIA', NULL, NULL, NULL, NULL, 'TORTAS', TRUE, 2);
+
+SELECT * FROM pedidos;
+SELECT * FROM clientes;

@@ -125,7 +125,7 @@ public class MainController {
             return;
         }
         // Polimorfismo de interfaz Despachable (C3)
-        mostrarAlerta(Alert.AlertType.INFORMATION, "Guía de Despacho", seleccionado.getDetalleEspecifico());
+        mostrarAlerta(Alert.AlertType.INFORMATION, "Guía de Despacho", seleccionado.generarDetalleGuia());
     }
 
     @FXML
@@ -149,7 +149,7 @@ public class MainController {
     @FXML
     private void onNuevoCliente() {
         try {
-            FXMLLoader loader = new FXMLLoader(getClass().getResource("/com/example/distribuidorapansur/ClienteForm-View.fxml"));
+            FXMLLoader loader = new FXMLLoader(getClass().getResource("/com/example/distribuidorapansur/ClienteForm-view.fxml"));
             Parent root = loader.load();
             ClienteFormController controller = loader.getController();
             controller.setClienteRepository(clienteRepository);
@@ -166,7 +166,7 @@ public class MainController {
 
     private void abrirFormularioPedido(Pedido pedidoAEditar) {
         try {
-            FXMLLoader loader = new FXMLLoader(getClass().getResource("/com/example/distribuidorapansur/PedidoForm-View.fxml"));
+            FXMLLoader loader = new FXMLLoader(getClass().getResource("/com/example/distribuidorapansur/PedidoForm-view.fxml"));
             Parent root = loader.load();
             PedidoFormController controller = loader.getController();
             controller.inicializarDatos(pedidoRepository, clienteRepository, pedidoAEditar);
